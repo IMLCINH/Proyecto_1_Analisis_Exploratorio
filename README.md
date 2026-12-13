@@ -20,3 +20,4 @@ Con el análisis exploratorio se entiende el negocio y se prepara el dato para l
 
 ---
 Autor: Iván Martín - Científico de Datos
+<img width="1240" height="580" alt="image" src="https://github.com/user-attachments/assets/f8419425-bdf6-4957-a8a0-2ea44f479aa0" />
