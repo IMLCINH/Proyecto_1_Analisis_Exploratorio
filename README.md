@@ -18,7 +18,7 @@ Dataset de clientes con edad, ciudad, compras y gasto. Se limpian valores vacío
 
 Con el análisis exploratorio se entiende el negocio y se prepara el dato para los siguientes proyectos.
 
-<img width="1800" height="1100" alt="image" src="https://github.com/user-attachments/assets/6c63608e-5487-4198-beba-b7310d6cda38" />
+<img src="grafico_animado.gif" width="600"><img src="grafico_animado.gif" width="600">
 
 Autor: Iván Martín - Científico de Datos
 
